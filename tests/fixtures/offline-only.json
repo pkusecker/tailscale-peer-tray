@@ -1,0 +1,33 @@
+{
+  "BackendState": "Running",
+  "Self": {
+    "HostName": "my-pc",
+    "TailscaleIPs": ["100.64.0.1"]
+  },
+  "Peer": {
+    "offline-1": {
+      "HostName": "phone-a",
+      "OS": "android",
+      "TailscaleIPs": ["100.64.0.10"],
+      "Online": false,
+      "CurAddr": "",
+      "Relay": "hkg",
+      "PeerRelay": "",
+      "TxBytes": 0,
+      "RxBytes": 0,
+      "LastSeen": "2026-12-20T11:45:03.1Z"
+    },
+    "offline-2": {
+      "HostName": "phone-b",
+      "OS": "android",
+      "TailscaleIPs": ["100.64.0.11"],
+      "Online": false,
+      "CurAddr": "",
+      "Relay": "tok",
+      "PeerRelay": "",
+      "TxBytes": 0,
+      "RxBytes": 0,
+      "LastSeen": "2026-12-20T11:44:55.1Z"
+    }
+  }
+}

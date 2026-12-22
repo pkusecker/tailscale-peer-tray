@@ -1,0 +1,8 @@
+{
+  "BackendState": "Stopped",
+  "Self": {
+    "HostName": "my-pc",
+    "TailscaleIPs": ["100.64.0.1"]
+  },
+  "Peer": {}
+}

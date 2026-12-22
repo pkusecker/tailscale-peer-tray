@@ -1,0 +1,23 @@
+{
+  "BackendState": "Running",
+  "Self": {
+    "HostName": "my-pc",
+    "TailscaleIPs": ["100.64.0.1"]
+  },
+  "CurrentTailnet": { "Name": "example-tailnet" },
+  "Peer": {
+    "node-peer-relay": {
+      "HostName": "relay-box",
+      "OS": "linux",
+      "TailscaleIPs": ["100.80.171.73"],
+      "Online": true,
+      "Active": true,
+      "CurAddr": "",
+      "Relay": "hkg",
+      "PeerRelay": "100.64.0.9:40000:vni:619",
+      "TxBytes": 2048,
+      "RxBytes": 4096,
+      "LastHandshake": "2026-12-22T02:00:00Z"
+    }
+  }
+}

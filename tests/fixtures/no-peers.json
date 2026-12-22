@@ -1,0 +1,9 @@
+{
+  "BackendState": "Running",
+  "Self": {
+    "HostName": "my-pc",
+    "TailscaleIPs": ["100.64.0.1"]
+  },
+  "CurrentTailnet": { "Name": "example-tailnet" },
+  "Peer": {}
+}

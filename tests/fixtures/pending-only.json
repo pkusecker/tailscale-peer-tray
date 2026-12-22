@@ -1,0 +1,22 @@
+{
+  "BackendState": "Running",
+  "Self": {
+    "HostName": "my-pc",
+    "TailscaleIPs": ["100.64.0.1"]
+  },
+  "Peer": {
+    "pending-1": {
+      "HostName": "fresh-phone",
+      "OS": "android",
+      "TailscaleIPs": ["100.100.2.1"],
+      "Online": true,
+      "Active": false,
+      "CurAddr": "",
+      "Relay": "hkg",
+      "PeerRelay": "",
+      "TxBytes": 0,
+      "RxBytes": 0,
+      "LastHandshake": "0001-01-01T00:00:00Z"
+    }
+  }
+}
