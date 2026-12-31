@@ -1,5 +1,6 @@
 @echo off
 setlocal
-call "%~dp0build.cmd" || exit /b 1
-build\StatusTests.exe tests\fixtures
-endlocal
+set "ROOT=%~dp0"
+set "PATH=%ROOT%.tools\mingw;%USERPROFILE%\.cargo\bin;%PATH%"
+cd /d "%ROOT%"
+cargo test --all-targets
